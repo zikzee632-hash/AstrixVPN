@@ -13,7 +13,7 @@
 
 ### [⬇️ Download the latest APK](../../releases/latest)
 
-**English** · [فارسی](README.fa.md)
+**English** · [Русский](README.ru.md) · [中文](README.zh-CN.md)
 
 </div>
 
