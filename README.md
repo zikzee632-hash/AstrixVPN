@@ -8,7 +8,6 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/zikzee632-hash/AstrixVPN?style=flat-square&color=FF7A1A&label=Release)](https://github.com/zikzee632-hash/AstrixVPN/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android-34A853?style=flat-square&logo=android&logoColor=white)](https://github.com/zikzee632-hash/AstrixVPN/releases/latest)
-[![Website](https://img.shields.io/badge/Website-as.centralwest.shop-141416?style=flat-square)](https://as.centralwest.shop)
 
 [English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
@@ -44,7 +43,6 @@ Choose the build that matches your Android device:
 
 ## Links
 
-- **Official Website:** [as.centralwest.shop](https://as.centralwest.shop)
 - **Windows Edition:** [AstrixVPN for Windows](https://github.com/zikzee632-hash/AstrixVPN-Windows)
 - **Report a Bug:** [Open an Issue](https://github.com/zikzee632-hash/AstrixVPN/issues)
 - **Support:** `support@astrixvpn.app`
