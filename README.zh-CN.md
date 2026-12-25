@@ -38,6 +38,29 @@
 
 ## 链接
 
+## 团队
+
+<table align="center">
+  <tr>
+    <td align="center" width="140">
+      <a href="https://github.com/CallMeErfan">
+        <img src=".github/assets/avatar-erfan.svg" width="64" height="64" alt="CallMeErfan" /><br />
+        <sub><b>CallMeErfan</b></sub>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <img src=".github/assets/avatar-jimmy.svg" width="64" height="64" alt="Jimmy Neutron" /><br />
+      <sub><b>Jimmy Neutron</b></sub>
+    </td>
+    <td align="center" width="140">
+      <img src=".github/assets/avatar-butter4ly.svg" width="64" height="64" alt="Butter4ly" /><br />
+      <sub><b>Butter4ly</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 - **问题反馈：** [Open an Issue](https://github.com/zikzee632-hash/AstrixVPN/issues)
 - **客服邮箱：** `support@astrixvpn.app`
 
