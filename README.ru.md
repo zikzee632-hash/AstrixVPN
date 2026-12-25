@@ -1,85 +1,48 @@
 <div align="center">
 
-<img src="screenshots/logo.png" width="96" alt="Astrix VPN">
+<img src=".github/assets/logo.svg" width="96" height="96" alt="Astrix VPN" />
 
-# Astrix VPN для Android
+# Astrix VPN
 
-**Быстрый и приватный VPN для Android с поддержкой нескольких протоколов.**
+**Быстрый, приватный и современный VPN для Android.**
 
-[![Latest Release](https://img.shields.io/github/v/release/zikzee632-hash/AstrixVPN?label=latest%20release&color=orange)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/zikzee632-hash/AstrixVPN/total?label=downloads&color=blue)](../../releases)
-[![Platform](https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white)](#скачать)
-[![License](https://img.shields.io/badge/license-Proprietary-lightgrey)](#)
+[![Latest Release](https://img.shields.io/github/v/release/zikzee632-hash/AstrixVPN?style=flat-square&color=FF7A1A&label=Release)](https://github.com/zikzee632-hash/AstrixVPN/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Android-34A853?style=flat-square&logo=android&logoColor=white)](https://github.com/zikzee632-hash/AstrixVPN/releases/latest)
+[![Website](https://img.shields.io/badge/Website-as.centralwest.shop-141416?style=flat-square)](https://as.centralwest.shop)
 
-### [⬇️ Скачать последний APK](../../releases/latest)
-
-[English](README.md) · **Русский** · [中文](README.zh-CN.md)
+[English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
-<table align="center">
-  <tr>
-    <td align="center"><img src=".github/assets/screenshot-splash.png" alt="Экран загрузки Astrix VPN" width="240"></td>
-    <td align="center"><img src=".github/assets/screenshot-login.png" alt="Экран входа Astrix VPN" width="240"></td>
-  </tr>
-</table>
-
 ---
 
-## Скачать
+## Скачать (`v6.8.0`)
 
-Скачайте APK для вашего устройства из [последнего релиза](../../releases/latest):
-
-| APK | Для кого |
-|---|---|
-| `*-arm64-v8a.apk` | **Рекомендуется** — 64-битный ARM (`arm64-v8a`), большинство современных телефонов Android |
-| `*-armeabi-v7a.apk` | 32-битный ARM (`armeabi-v7a`), старые устройства Android |
-
-> Не знаете, какой вариант нужен? Сначала выберите **`arm64-v8a`**. Вариант `armeabi-v7a` нужен только для старых 32-битных устройств или если 64-битный APK не устанавливается.
-
-Старые версии доступны на [странице Releases](../../releases), но для самых новых протоколов, исправлений и обновлений безопасности рекомендуется последний релиз.
-
-### Установка
-
-1. Скачайте APK, подходящий для вашего устройства, из [последнего релиза](../../releases/latest).
-2. Откройте скачанный файл. Если Android спросит, разрешите вашему браузеру или файловому менеджеру устанавливать приложения из этого источника.
-3. Откройте **Astrix VPN**, войдите в аккаунт, оставьте локацию на **Auto** (или выберите её сами) и нажмите **Connect**.
-
-### Обновления
-
-Astrix VPN может обновлять сам себя прямо в приложении, подбирая сборку под архитектуру вашего устройства, поэтому обычно вручную скачивать новый APK не нужно. Вы всегда можете проверить [последний релиз](../../releases/latest), чтобы увидеть самую новую версию и список изменений.
+| Версия | Архитектура | Для каких устройств | Ссылка |
+| :--- | :--- | :--- | :--- |
+| **64-bit** | `arm64-v8a` | Большинство современных смартфонов (рекомендуется) | [Скачать APK](https://github.com/zikzee632-hash/AstrixVPN/releases/download/v6.8.0/app-ovpn23-arm64-v8a-release.apk) |
+| **32-bit** | `armeabi-v7a` | Более старые 32-битные устройства | [Скачать APK](https://github.com/zikzee632-hash/AstrixVPN/releases/download/v6.8.0/app-ovpn23-armeabi-v7a-release.apk) |
+| **Universal** | Все ABI | Подходит для любого устройства Android | [Скачать APK](https://github.com/zikzee632-hash/AstrixVPN/releases/download/v6.8.0/app-ovpn23-universal-release.apk) |
 
 ---
 
 ## Возможности
 
-### Протоколы
-
-- **Несколько протоколов** — WireGuard, AmneziaWG, OpenVPN (UDP/TCP), HyperFlow и SecLink.
-
-### Сеть
-
-- **Глобальная сеть серверов** — 150 локаций с задержкой в реальном времени, поиском, избранным и подключением Auto в одно касание.
-- **Split Tunneling** — выбирайте, какие приложения идут через VPN, а какие подключаются напрямую.
-
-### Защита
-
-- **Защита Wall-E** — блокировка на уровне DNS для рекламы, трекеров, вредоносного ПО, криптомошенничества и контента для взрослых, со статистикой в реальном времени.
-
-### Интерфейс и удобство
-
-- **Современный интерфейс Glass** — нативный интерфейс Android с тёмной и светлой темами и поддержкой нескольких языков.
-- **Встроенные инструменты** — тест скорости, диагностика подключения, виджеты на главном экране и плитка быстрых настроек.
-- **Обновления в приложении** — автоматические обновления под архитектуру устройства прямо внутри приложения.
+- **Мультипротокольность:** WireGuard / AmneziaWG, OpenVPN (UDP и TCP), IKEv2 и Xray (HyperFlow / Hydra).
+- **Режимы Lite и Full:** Мгновенное переключение между лёгким минималистичным и полным режимом.
+- **Защита Wall-E:** Встроенная блокировка рекламы, трекеров, фишинга и вредоносных доменов.
+- **Раздельное туннелирование:** Гибкая маршрутизация по приложениям и странам.
+- **Реальный пинг:** Живые измерения задержки для выбора самого быстрого сервера.
+- **Без рекламы:** Чистый интерфейс без всплывающей рекламы.
 
 ---
 
-## Также доступно для Windows
+## Ссылки
 
-Пользуетесь Astrix VPN и на компьютере? Скачайте настольную версию [Astrix VPN для Windows](https://github.com/zikzee632-hash/AstrixVPN-Windows) — аккаунт общий, поэтому ваш тариф и устройства будут с вами и на телефоне, и на ПК.
-
----
+- **Официальный сайт:** [as.centralwest.shop](https://as.centralwest.shop)
+- **Сообщить об ошибке:** [Open an Issue](https://github.com/zikzee632-hash/AstrixVPN/issues)
+- **Поддержка:** `support@astrixvpn.app`
 
 <div align="center">
-<sub>© Astrix VPN · <a href="mailto:support@metrixvpn.app">support@metrixvpn.app</a></sub>
+  <sub>© 2026 Astrix VPN. Все права защищены.</sub>
 </div>
